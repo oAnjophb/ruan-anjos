@@ -29,6 +29,22 @@ const SORTED_PROJECTS = [...PROJECTS].sort(
   (a, b) => parseYearField(a.workTime) - parseYearField(b.workTime),
 );
 
+function ProjectLogo({
+  logo,
+  className,
+  strokeWidth,
+}: {
+  logo: Project["logoProject"];
+  className?: string;
+  strokeWidth?: number;
+}) {
+  if (typeof logo === "string") {
+    return <img src={logo} alt="" className={`object-contain ${className ?? ""}`} />;
+  }
+  const Logo = logo;
+  return <Logo className={className} strokeWidth={strokeWidth} />;
+}
+
 function ProjectCard({ Project }: { Project: Project }) {
   const hasLink = Boolean(Project.linkProject);
 
@@ -68,7 +84,7 @@ function ProjectCard({ Project }: { Project: Project }) {
             </>
           ) : (
             <div className="flex h-full items-center justify-center bg-linear-to-br from-orange-500/5 to-transparent text-neutral-700 transition-colors group-hover:text-orange-500/40">
-              <Project.logoProject className="h-12 w-12" strokeWidth={1} />
+              <ProjectLogo logo={Project.logoProject} className="h-12 w-12" strokeWidth={1} />
             </div>
           )}
         </div>
@@ -77,7 +93,7 @@ function ProjectCard({ Project }: { Project: Project }) {
       {/* Informacoes */}
       <div className="flex flex-col p-6">
         <div className="mb-4 flex h-10 w-10 items-center justify-center border border-white/10 bg-[#0A0A0A] text-orange-500 transition-colors group-hover:bg-orange-500 group-hover:text-black">
-          <Project.logoProject className="h-5 w-5" />
+          <ProjectLogo logo={Project.logoProject} className="h-5 w-5" />
         </div>
         <span className="mb-2 block font-mono text-xs uppercase tracking-widest text-neutral-500">
           {Project.workTime}
