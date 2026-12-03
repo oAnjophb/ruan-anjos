@@ -18,9 +18,9 @@ export function About() {
           <div className="md:col-span-3 space-y-6">
             <p className="text-xl text-neutral-300 leading-relaxed font-light">
               I'm Ruan Anjos, a Full Stack Dev and Computer Systems student at
-              UESPI, Parnaíba Campus. Right now, I'm working as a Software
-              Engineering intern, really focusing on nailing down solid
-              requirements and keeping business rules crystal clear. My go-to
+              UESPI, Parnaíba Campus. From November 2025 to November 2026, I
+              worked as a Software Engineering intern, focusing on nailing down
+              solid requirements and keeping business rules crystal clear. My go-to
               stack includes TypeScript, React, Next.js, NestJS, and Python. I
               always prioritize Clean Architecture and TDD to make sure the code
               is bulletproof. I just love turning tricky problems into smooth,
@@ -33,10 +33,11 @@ export function About() {
               Programming (OOP).
             </p>
             <p className="text-lg text-neutral-400 leading-relaxed font-light">
-              November 2025: A major turning point. I officially landed my gig
-              as a Software Engineering Intern - Requirements Analyst. This is
-              where I got my hands dirty applying BPMN & UML, tackling robust
-              requirement breakdowns and business rules head-on.
+              November 2025 - November 2026: A major turning point. I
+              officially landed my gig as a Software Engineering Intern -
+              Requirements Analyst. This is where I got my hands dirty applying
+              BPMN & UML, tackling robust requirement breakdowns and business
+              rules head-on.
             </p>
             <p className="text-xl text-white italic font-serif pt-4 border-t border-white/10 mt-6">
               "The best way to predict The future is to create it"

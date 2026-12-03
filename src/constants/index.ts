@@ -33,7 +33,7 @@ export const ACHIEVEMENTS: Achievement[] = [
   },
   {
     icon: "solar:cpu-bolt-bold-duotone",
-    year: "November 2025 - Currently",
+    year: "November 2025 - November 2026",
     title: "Breaking Into the Industry",
     quote:
       "A major turning point: officially landing my gig as a Software Engineering Intern - Requirements Analyst. This is where I got my hands dirty applying BPMN & UML, tackling robust requirement breakdowns and business rules head-on.",
